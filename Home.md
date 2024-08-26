@@ -1,6 +1,6 @@
 # SuperNano
 
-**SuperNano** adalah editor teks berbasis konsol yang dirancang untuk mempermudah pengelolaan file dan direktori secara langsung dari command line. Dengan menggunakan `urwid`, aplikasi ini menawarkan antarmuka pengguna yang interaktif dan fungsional di lingkungan berbasis teks. Di bawah ini, Anda akan menemukan dokumentasi lengkap mengenai fitur, pengaturan, dan panduan penggunaan SuperNano.
+**SuperNano** adalah editor teks berbasis konsol yang dirancang untuk mempermudah pengelolaan file dan direktori secara langsung dari command line. Dengan menggunakan `win-curses`, aplikasi ini menawarkan antarmuka pengguna yang interaktif dan fungsional di lingkungan berbasis teks. Di bawah ini, Anda akan menemukan dokumentasi lengkap mengenai fitur, pengaturan, dan panduan penggunaan SuperNano.
 
 ## Daftar Isi
 
