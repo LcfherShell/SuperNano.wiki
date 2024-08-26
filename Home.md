@@ -34,7 +34,7 @@
 1. **Clone Repository**
 
    ```bash
-   git clone https://github.com/username/supernano.git
+   git clone https://github.com/LcfherShell/SuperNano.git
    cd supernano
    ```
 
@@ -99,5 +99,3 @@ Jika Anda mengalami masalah dengan SuperNano, pertimbangkan langkah-langkah beri
 SuperNano dilisensikan di bawah [MIT License](LICENSE). Lihat berkas LICENSE untuk detail lebih lanjut.
 
 ---
-
-Halaman wiki ini dapat diperluas dengan menambahkan lebih banyak detail tentang setiap bagian, termasuk contoh kode, tangkapan layar, dan panduan tambahan sesuai kebutuhan pengguna.
