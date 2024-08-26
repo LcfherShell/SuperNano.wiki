@@ -16,7 +16,7 @@
 
 ## Fitur Utama
 
-- **Antarmuka Pengguna Interaktif**: Menggunakan `urwid` untuk menyediakan antarmuka berbasis teks yang responsif dan mudah digunakan.
+- **Antarmuka Pengguna Interaktif**: Menggunakan `win-curses` untuk menyediakan antarmuka berbasis teks yang responsif dan mudah digunakan.
 - **Manajemen File**: Mengelola file dan direktori dengan kemampuan untuk membuka, menyimpan, dan menghapus file.
 - **Undo/Redo**: Menyediakan fitur undo dan redo untuk mengelola perubahan teks.
 - **Pencarian File**: Mencari file dan direktori di dalam folder yang dipilih.
@@ -27,7 +27,7 @@
 ### Prasyarat
 
 - Python 3.6 atau lebih baru
-- `urwid`
+- Pip versi terbaru
 
 ### Langkah Instalasi
 
