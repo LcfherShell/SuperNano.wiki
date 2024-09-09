@@ -1,5 +1,8 @@
-# SuperNano
 [![LcfherShell](https://github.com/LcfherShell/local_svg/blob/main/lcfhershell.svg)](https://github.com/LcfherShell)
+# SuperNano
+
+<img src="https://repository-images.githubusercontent.com/847198464/b36c0223-b3fa-4846-8f82-21e1b48d7021" alt="SuperNano" style="max-width: 100%; height: auto;" />
+
 **SuperNano** is a console-based text editor designed to simplify file and directory management directly from the command line. Using `win-curses`, this application offers an interactive and functional user interface in a text-based environment. Below, you will find complete documentation regarding the features, setup, and usage guide for SuperNano.
 
 ## Table of Contents
