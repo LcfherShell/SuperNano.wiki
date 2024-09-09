@@ -93,7 +93,8 @@ If you encounter issues with SuperNano, consider the following steps:
 
 ## Demo
 
-[![Watch the Demo](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://github.com/LcfherShell/SuperNano/blob/main/demo/ccccc.mp4)
+[Download Video](https://github.com/LcfherShell/SuperNano/blob/main/demo/ccccc.mp4)
+This video demonstrates SuperNano's user interface, including file navigation, text editing, as well as the undo/redo feature. Make sure you watch to understand the flow of using this app!
 
 ## License
 
