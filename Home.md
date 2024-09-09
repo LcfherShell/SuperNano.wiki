@@ -1,106 +1,102 @@
+Berikut adalah terjemahan ke bahasa Inggris untuk README SuperNano:
+
+---
+
 # SuperNano
 
-**SuperNano** adalah editor teks berbasis konsol yang dirancang untuk mempermudah pengelolaan file dan direktori secara langsung dari command line. Dengan menggunakan `win-curses`, aplikasi ini menawarkan antarmuka pengguna yang interaktif dan fungsional di lingkungan berbasis teks. Di bawah ini, Anda akan menemukan dokumentasi lengkap mengenai fitur, pengaturan, dan panduan penggunaan SuperNano.
+**SuperNano** is a console-based text editor designed to simplify file and directory management directly from the command line. Using `win-curses`, this application offers an interactive and functional user interface in a text-based environment. Below, you will find complete documentation regarding the features, setup, and usage guide for SuperNano.
 
-## Daftar Isi
+## Table of Contents
 
-1. [Fitur Utama](#fitur-utama)
-2. [Instalasi](#instalasi)
-3. [Panduan Penggunaan](#panduan-penggunaan)
-   - [Antarmuka Pengguna](#antarmuka-pengguna)
-   - [Perintah dan Pintasan](#perintah-dan-pintasan)
-4. [Kustomisasi](#kustomisasi)
-5. [Pengembangan dan Kontribusi](#pengembangan-dan-kontribusi)
-6. [Troubleshooting](#troubleshooting)
-7. [Demo](#Demo)
-8. [Lisensi](#lisensi)
+1. [Main Features](#main-features)
+2. [Installation](#installation)
+3. [Usage Guide](#usage-guide)
+   - [User Interface](#user-interface)
+   - [Commands and Shortcuts](#commands-and-shortcuts)
+4. [Development and Contribution](#development-and-contribution)
+5. [Troubleshooting](#troubleshooting)
+6. [Demo](#demo)
+7. [License](#license)
 
-## Fitur Utama
+## Main Features
 
-- **Antarmuka Pengguna Interaktif**: Menggunakan `win-curses` untuk menyediakan antarmuka berbasis teks yang responsif dan mudah digunakan.
-- **Manajemen File**: Mengelola file dan direktori dengan kemampuan untuk membuka, menyimpan, dan menghapus file.
-- **Undo/Redo**: Menyediakan fitur undo dan redo untuk mengelola perubahan teks.
-- **Pencarian File**: Mencari file dan direktori di dalam folder yang dipilih.
-- **Kustomisasi**: Mendukung pengaturan tampilan dan fungsi sesuai kebutuhan pengguna.
+- **Interactive User Interface**: Utilizes `win-curses` to provide a responsive and easy-to-use text-based interface.
+- **File Management**: Manage files and directories with the ability to open, save, and delete files.
+- **Undo/Redo**: Offers undo and redo features to manage text changes.
+- **File Search**: Search for files and directories within the selected folder.
+- **Customization**: Supports customizable display and functionality based on the user's needs.
 
-## Instalasi
+## Installation
 
-### Prasyarat
+### Prerequisites
 
-- Python 3.6 atau lebih baru
-- Pip versi terbaru
+- Python 3.6 or newer
+- Latest version of Pip
 
-### Langkah Instalasi
+### Installation Steps
 
-1. **Clone Repository**
+1. **Clone the Repository**
 
    ```bash
    git clone https://github.com/LcfherShell/SuperNano.git
    cd supernano
    ```
 
-2. **Install Dependensi**
+2. **Install Dependencies**
 
    ```bash
    pip install -r requirements.txt
    ```
 
-3. **Jalankan Aplikasi**
+3. **Run the Application**
 
    ```bash
    python supernano.py <path-to-directory-or-file>
    ```
 
-## Panduan Penggunaan
+## Usage Guide
 
-### Antarmuka Pengguna
+### User Interface
 
-Aplikasi ini memiliki beberapa elemen utama:
+The application has several main elements:
 
-- **File Menu**: Menampilkan daftar file dan direktori di lokasi saat ini.
-- **Search Box**: Mengizinkan pengguna untuk mencari file berdasarkan nama.
-- **Text Block**: Area utama untuk menampilkan dan mengedit isi file.
-- **Current Directory Box**: Menampilkan direktori saat ini.
-- **Footer**: Menyediakan informasi tentang pintasan keyboard yang tersedia.
+- **File Menu**: Displays a list of files and directories in the current location.
+- **Search Box**: Allows users to search for files by name.
+- **Text Block**: The main area for displaying and editing the content of files.
+- **Current Directory Box**: Shows the current directory.
+- **Footer**: Provides information on available keyboard shortcuts.
 
-### Perintah dan Pintasan
+### Commands and Shortcuts
 
-- **Ctrl + S**: Simpan file yang sedang dibuka.
-- **Ctrl + D**: Hapus file yang sedang dipilih.
-- **Ctrl + Z**: Undo perubahan terakhir.
-- **Enter**: Pilih file atau direktori dari menu.
-- **Backspace**: Kembali ke direktori sebelumnya.
+- **Ctrl + S**: Save the currently opened file.
+- **Ctrl + D**: Delete the currently selected file.
+- **Ctrl + Z**: Undo the last change.
+- **Enter**: Select a file or directory from the menu.
+- **Backspace**: Return to the previous directory.
 
-## Kustomisasi
+## Development and Contribution
 
-Anda dapat mengkustomisasi SuperNano dengan mengedit berkas `config.py` yang terletak di direktori proyek. Beberapa pengaturan yang dapat diubah termasuk:
+If you're interested in contributing to the development of SuperNano, please follow these steps:
 
-- **Tampilan Konsol**: Mengubah judul dan warna jendela konsol.
-- **Pengaturan Pintasan Keyboard**: Menambahkan atau mengubah pintasan keyboard yang tersedia.
-
-## Pengembangan dan Kontribusi
-
-Jika Anda tertarik untuk berkontribusi pada pengembangan SuperNano, silakan ikuti langkah-langkah berikut:
-
-1. **Fork Repository**: Buat salinan repositori untuk pengembangan pribadi Anda.
-2. **Buat Branch Baru**: Buat branch baru untuk fitur atau perbaikan yang Anda usulkan.
-3. **Lakukan Perubahan**: Implementasikan fitur atau perbaikan yang diinginkan.
-4. **Push dan Pull Request**: Kirim pull request untuk review.
+1. **Fork the Repository**: Create a copy of the repository for your personal development.
+2. **Create a New Branch**: Create a new branch for the feature or fix you propose.
+3. **Make Changes**: Implement the desired features or fixes.
+4. **Push and Pull Request**: Submit a pull request for review.
 
 ## Troubleshooting
 
-Jika Anda mengalami masalah dengan SuperNano, pertimbangkan langkah-langkah berikut:
+If you encounter issues with SuperNano, consider the following steps:
 
-- **Periksa Log**: Cek file log untuk melihat jika ada kesalahan yang terdeteksi.
-- **Cek Koneksi dan Path**: Pastikan path yang digunakan valid dan dapat diakses.
-- **Lihat Dokumentasi**: Kunjungi halaman wiki untuk panduan dan solusi masalah umum.
+- **Check the Logs**: Look at the log file to see if any errors are detected.
+- **Verify Path and Connections**: Ensure the path being used is valid and accessible.
+- **Check the Documentation**: Visit the wiki page for guidance and solutions to common problems.
 
 ## Demo
 
-[Download Video](https://github.com/LcfherShell/SuperNano/blob/main/demo/ccccc.mp4" type="video/mp4)
+[![Watch the Demo](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://github.com/LcfherShell/SuperNano/blob/main/demo/ccccc.mp4)
 
-## Lisensi
+## License
 
-SuperNano dilisensikan di bawah [MIT License](LICENSE). Lihat berkas LICENSE untuk detail lebih lanjut.
+SuperNano is licensed under the [MIT License](LICENSE). See the LICENSE file for more details.
 
 ---
