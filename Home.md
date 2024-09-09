@@ -12,7 +12,8 @@
 4. [Kustomisasi](#kustomisasi)
 5. [Pengembangan dan Kontribusi](#pengembangan-dan-kontribusi)
 6. [Troubleshooting](#troubleshooting)
-7. [Lisensi](#lisensi)
+7. [Demo](#Demo)
+8. [Lisensi](#lisensi)
 
 ## Fitur Utama
 
@@ -94,10 +95,10 @@ Jika Anda mengalami masalah dengan SuperNano, pertimbangkan langkah-langkah beri
 - **Cek Koneksi dan Path**: Pastikan path yang digunakan valid dan dapat diakses.
 - **Lihat Dokumentasi**: Kunjungi halaman wiki untuk panduan dan solusi masalah umum.
 
-<video width="320" height="240" controls>
-  <source src="https://github.com/LcfherShell/SuperNano/blob/main/demo/ccccc.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+## Demo
+
+[Download Video](https://github.com/LcfherShell/SuperNano/blob/main/demo/ccccc.mp4" type="video/mp4)
+
 ## Lisensi
 
 SuperNano dilisensikan di bawah [MIT License](LICENSE). Lihat berkas LICENSE untuk detail lebih lanjut.
